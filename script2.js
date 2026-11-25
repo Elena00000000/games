@@ -27,57 +27,89 @@ let b = '3';
 alert(Number(a) + Number(b));
 
 
-let monthNumber = prompt('Введите номер месяца')
-switch (monthNumber) {
-    case 1:
-        console.log('зима')
-        break;
+let monthNumber = Number(prompt('Введите номер месяца'));
 
-    case 2:
-        console.log('зима')
-        break;
 
-    case 3:
-        console.log('весна')
-        break;
+if (monthNumber < 1 || monthNumber > 12) {
 
-    case 4:
-        console.log('весна')
-        break;
+    console.log('Номер месяца должен быть от 1 до 12');
 
-    case 5:
-        console.log('весна')
-        break;
+} else {
 
-    case 6:
-        console.log('лето')
-        break;
+    switch (monthNumber) {
 
-    case 7:
-        console.log('лето')
-        break;
+        case 1: 
 
-    case 8:
-        console.log('лето')
-        break;
+            console.log('Январь: Сезон: Зима');
 
-    case 9:
-        console.log('осень')
-        break;
+            break;
 
-    case 10:
-        console.log('осень')
-        break;
+        case 2: 
 
-    case 11:
-        console.log('осень')
-        break;
+            console.log('Февраль: Сезон: Зима');
 
-    case 12:
-        console.log('зима')
-        break;
+            break;
 
-    default:
-        console.log('номер месяца не может быть больше 13')
-        break;
+        case 3: 
+
+            console.log('Март: Сезон: Весна');
+
+            break;
+
+        case 4: 
+
+            console.log('Апрель: Сезон: Весна');
+
+            break;
+
+        case 5:
+
+            console.log('Май: Сезон: Весна');
+
+            break;
+
+        case 6: 
+
+            console.log('Июнь: Сезон: Лето');
+
+            break;
+
+        case 7: 
+
+            console.log('Июль: Сезон: Лето');
+
+            break;
+
+        case 8:        
+
+            console.log('Август: Сезон: Лето');
+
+            break;
+
+        case 9: 
+
+            console.log('Сентябрь: Сезон: Осень');
+
+            break;
+
+        case 10:
+
+            console.log('Октябрь: Сезон: Осень');
+
+            break;
+
+        case 11: 
+
+            console.log('Ноябрь: Сезон: Осень');
+
+            break;
+
+        case 12: 
+
+            console.log('Декабрь: Сезон: Зима');
+
+            break;
+
+    }
+
 }
